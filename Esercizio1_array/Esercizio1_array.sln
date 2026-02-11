@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33829.357
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Esercizio1_array", "Esercizio1_array\Esercizio1_array.csproj", "{7090ACDB-AF9C-45C7-9A56-771B6890D93A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7090ACDB-AF9C-45C7-9A56-771B6890D93A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7090ACDB-AF9C-45C7-9A56-771B6890D93A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7090ACDB-AF9C-45C7-9A56-771B6890D93A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7090ACDB-AF9C-45C7-9A56-771B6890D93A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FA17B37F-5E1F-4F76-83E0-569E34E3C19F}
+	EndGlobalSection
+EndGlobal
